@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Departments</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #1e293b;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    header h1 {
+      color: #0f172a;
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #475569;
+      font-size: 1rem;
+    }
+
+    /* CSS Grid Container */
+    .department-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+      gap: 20px; /* Spacing between boxes */
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Individual Department Box */
+    .department-box {
+      background-color: #d6eaf8; /* Light blue background */
+      border: 2px solid #2e86c1; /* Solid border */
+      border-radius: 8px;
+      padding: 32px 20px;
+      text-align: center; /* Center alignment */
+      font-weight: bold; /* Bold text */
+      font-size: 1.15rem;
+      color: #154360;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .department-box:hover {
+      background-color: #aed6f1;
+      transform: translateY(-3px);
+    }
+
+    /* Responsive adjustment for smaller screens */
+    @media (max-width: 768px) {
+      .department-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .department-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Academic Departments</h1>
+    <p>Explore our undergraduate and postgraduate engineering programs</p>
+  </header>
+
+  <main class="department-grid">
+    <div class="department-box">Computer Science</div>
+    <div class="department-box">Electronics</div>
+    <div class="department-box">Information Technology</div>
+    <div class="department-box">Mechanical</div>
+    <div class="department-box">Civil</div>
+    <div class="department-box">Electrical</div>
+  </main>
+
+</body>
+</html>

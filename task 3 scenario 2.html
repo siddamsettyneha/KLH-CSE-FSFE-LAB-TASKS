@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Doctor Profiles</title>
+  <style>
+    /* Reset and Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f7f9;
+      color: #333;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      color: #0d47a1;
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #555;
+      font-size: 1rem;
+    }
+
+    /* Flexbox Container for Doctor Cards */
+    .doctor-container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Individual Doctor Profile Card */
+    .doctor-card {
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      padding: 24px;
+      flex: 1 1 300px; /* Grow, shrink, and set base width of 300px */
+      max-width: 340px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-top: 5px solid #1976d2;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .doctor-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    .doctor-header {
+      margin-bottom: 16px;
+      border-bottom: 1px solid #eeeeee;
+      padding-bottom: 12px;
+    }
+
+    .doctor-name {
+      font-size: 1.35rem;
+      color: #0d47a1;
+      margin-bottom: 4px;
+    }
+
+    .doctor-specialization {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #1976d2;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .doctor-details {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .doctor-details li {
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .doctor-details strong {
+      color: #222;
+      display: inline-block;
+      width: 105px;
+    }
+
+    .book-btn {
+      background-color: #1976d2;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 16px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .book-btn:hover {
+      background-color: #0d47a1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Meet Our Specialists</h1>
+    <p>Dedicated healthcare professionals available for consultation</p>
+  </header>
+
+  <main class="doctor-container">
+    <!-- Doctor 1 -->
+    <article class="doctor-card">
+      <div>
+        <div class="doctor-header">
+          <h2 class="doctor-name">Dr. Ananya Sharma</h2>
+          <p class="doctor-specialization">Cardiologist</p>
+        </div>
+        <ul class="doctor-details">
+          <li><strong>Experience:</strong> 14 Years</li>
+          <li><strong>Timings:</strong> Mon – Fri<br>09:00 AM – 01:00 PM</li>
+        </ul>
+      </div>
+      <a href="#book" class="book-btn">Book Appointment</a>
+    </article>
+
+    <!-- Doctor 2 -->
+    <article class="doctor-card">
+      <div>
+        <div class="doctor-header">
+          <h2 class="doctor-name">Dr. Rohan Verma</h2>
+          <p class="doctor-specialization">Orthopedic Surgeon</p>
+        </div>
+        <ul class="doctor-details">
+          <li><strong>Experience:</strong> 11 Years</li>
+          <li><strong>Timings:</strong> Tue – Sat<br>10:30 AM – 03:30 PM</li>
+        </ul>
+      </div>
+      <a href="#book" class="book-btn">Book Appointment</a>
+    </article>
+
+    <!-- Doctor 3 -->
+    <article class="doctor-card">
+      <div>
+        <div class="doctor-header">
+          <h2 class="doctor-name">Dr. Priya Nair</h2>
+          <p class="doctor-specialization">Pediatrician</p>
+        </div>
+        <ul class="doctor-details">
+          <li><strong>Experience:</strong> 9 Years</li>
+          <li><strong>Timings:</strong> Mon – Sat<br>04:00 PM – 08:00 PM</li>
+        </ul>
+      </div>
+      <a href="#book" class="book-btn">Book Appointment</a>
+    </article>
+  </main>
+
+</body>
+</html>
